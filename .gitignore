@@ -1,0 +1,9 @@
+*.prg
+*.iq
+bin/
+.settings/
+**/gen/**
+!**/gen/ListData.mc
+mir/
+internal-mir/
+*.debug.xml

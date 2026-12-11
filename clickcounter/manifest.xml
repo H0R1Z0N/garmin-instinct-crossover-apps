@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application entry="ClickCounterApp" id="366c8b4cdb49c5e0a4543fe9704b4523"
+      launcherIcon="@Drawables.LauncherIcon" name="@Strings.AppName"
+      minApiLevel="3.2.0" type="watch-app">
+    <iq:products><iq:product id="instinctcrossover"/></iq:products>
+    <iq:permissions/>
+    <iq:languages><iq:language>eng</iq:language></iq:languages>
+  </iq:application>
+</iq:manifest>
